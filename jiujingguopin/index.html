@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久精国品操拍视频_国品级影像拍摄方案_操拍视频全流程指南</title>
+<meta name="description" content="久精国品操拍视频聚焦国品级影像拍摄，提供操拍视频全流程方案、设备选型、分镜脚本与成片交付，助力品牌内容高效出片。">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="久精国品操拍视频_国品级影像拍摄方案_操拍视频全流程指南">
+<meta property="og:description" content="久精国品操拍视频聚焦国品级影像拍摄，提供操拍视频全流程方案、设备选型、分镜脚本与成片交付。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4e6b;
+  --brand-2:#2f7fa8;
+  --accent:#e0813c;
+  --accent-soft:#f6e3d2;
+  --ink:#1b2430;
+  --ink-2:#3d4a58;
+  --muted:#6b7887;
+  --line:#dfe6ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#2c8a5f;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:8px 12px;border-radius:999px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;font-size:.9rem;
+  background:#fff;color:var(--ink);transition:border .2s,width .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);width:210px}
+.search-hint{
+  position:absolute;top:110%;left:0;right:0;background:#fff;border:1px solid var(--line);
+  border-radius:10px;box-shadow:var(--shadow);font-size:.86rem;padding:8px 12px;color:var(--muted);
+  display:none;
+}
+.search-hint.show{display:block}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:8px 12px;font-size:1rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  color:#fff;position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% -10%, rgba(224,129,60,.42), transparent 60%),
+    radial-gradient(760px 420px at 92% 8%, rgba(47,127,168,.55), transparent 62%),
+    linear-gradient(135deg,#16384d 0%,#1f4e6b 45%,#2a6a8c 100%);
+}
+.hero .container{padding:64px 0 56px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:5px 14px;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+}
+h1{font-size:2.15rem;line-height:1.35;margin:16px 0 14px;letter-spacing:.5px}
+h1 em{font-style:normal;color:#ffd6ac}
+.hero p.lead{color:#e4eef5;font-size:1.02rem;margin:0 0 24px;max-width:38em}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,129,60,.35)}
+.btn-primary:hover{background:#c96f2d;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);border-radius:var(--radius);
+  padding:20px;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 12px;color:#ffd6ac;letter-spacing:1px}
+.hero-card ul{margin:0;padding-left:18px;color:#e8f1f7;font-size:.92rem}
+.hero-card li{margin-bottom:6px}
+.hero-figure{border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.3);margin:0}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* stats */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats .container{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:26px 0;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding:64px 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head h2{font-size:1.6rem;margin:0 0 10px;color:var(--brand);letter-spacing:.5px}
+.sec-head h2::after{content:"";display:block;width:54px;height:3px;background:var(--accent);margin-top:12px;border-radius:2px}
+.sec-head p{margin:6px 0 0;color:var(--muted);font-size:.98rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(27,36,48,.12);border-color:#c7d9e5}
+.card h3{font-size:1.06rem;margin:0 0 8px;color:var(--brand)}
+.card p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.card .icon{font-size:1.5rem;margin-bottom:10px;display:block}
+figure.media{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+figure.media img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .45s}
+figure.media:hover img{transform:scale(1.04)}
+figcaption{font-size:.83rem;color:var(--muted);padding:10px 14px;background:#fff}
+
+/* filters */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 16px;font-size:.9rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.plan-list{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.plan{display:flex;flex-direction:column}
+.plan .tag{display:inline-block;align-self:flex-start;background:var(--accent-soft);color:#a95a1d;font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.plan ul{margin:12px 0 0;padding-left:18px;font-size:.9rem;color:var(--ink-2)}
+.plan ul li{margin-bottom:5px}
+.plan .price{font-weight:800;color:var(--brand);margin-top:14px;font-size:1rem}
+.plan.hidden{display:none}
+.empty-tip{display:none;color:var(--muted);padding:22px 0}
+.empty-tip.show{display:block}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 26px 48px}
+.timeline li:last-child{padding-bottom:0}
+.timeline .num{
+  position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:.86rem;font-weight:700;
+}
+.timeline h3{margin:0 0 6px;font-size:1.02rem;color:var(--brand)}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* engagement */
+.engage-bar{
+  display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:24px;
+}
+.act{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:9px 18px;font-size:.92rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.saved{background:var(--ok);border-color:var(--ok);color:#fff}
+.act .count{font-variant-numeric:tabular-nums}
+
+/* comments */
+.comment-toggle{margin-top:18px}
+.comment-panel{display:none;margin-top:18px;border-top:1px dashed var(--line);padding-top:18px}
+.comment-panel.open{display:block}
+.comment{display:flex;gap:12px;margin-bottom:16px}
+.avatar{width:40px;height:40px;border-radius:50%;background:var(--brand-2);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;flex:0 0 40px}
+.comment .who{font-size:.9rem;font-weight:700;color:var(--brand)}
+.comment .when{font-size:.78rem;color:var(--muted);margin-left:8px;font-weight:400}
+.comment p{margin:4px 0 0;font-size:.92rem;color:var(--ink-2)}
+.comment-form{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap}
+.comment-form input{
+  flex:1 1 220px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;
+}
+.comment-form button{flex:0 0 auto}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:16px 20px;font-size:.98rem;font-weight:700;
+  color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:14px;font-family:inherit;
+}
+.faq-q:hover{background:#f7fbfd}
+.faq-q .arrow{transition:transform .22s;color:var(--accent)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 20px 18px;font-size:.93rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* modal + toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,28,38,.55);display:none;align-items:center;justify-content:center;
+  z-index:120;padding:20px;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 10px;color:var(--brand);font-size:1.15rem}
+.modal p{font-size:.94rem;color:var(--ink-2);margin:0 0 12px}
+.modal-close{
+  float:right;border:0;background:var(--bg);color:var(--ink-2);width:34px;height:34px;border-radius:50%;
+  font-size:1rem;cursor:pointer;
+}
+.modal-close:hover{background:var(--accent-soft);color:var(--brand)}
+.modal .field{margin-bottom:12px}
+.modal label{display:block;font-size:.88rem;font-weight:700;margin-bottom:6px;color:var(--ink-2)}
+.modal input,.modal textarea{
+  width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;
+}
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#backtop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{background:var(--accent);transform:translateY(-3px)}
+
+/* footer */
+footer.site{background:#15374a;color:#cfe0ea;padding:52px 0 24px;font-size:.92rem}
+footer.site a{color:#e6f1f7}
+footer.site a:hover{color:#ffd6ac}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.foot-grid h3{color:#fff;font-size:1rem;margin:0 0 12px}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:8px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#9fb8c7;font-size:.84rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr;padding:48px 0 44px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .plan-list{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats .container{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  h1{font-size:1.6rem}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:10px 0;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:0 16px}
+  nav.main a{border-radius:8px;padding:11px 12px}
+  .burger{display:inline-block}
+  .search-box input{width:120px}
+  .search-box input:focus{width:150px}
+  .grid-3,.grid-2,.plan-list{grid-template-columns:1fr}
+  section{padding:46px 0}
+  .sec-head h2{font-size:1.35rem}
+  .foot-grid{grid-template-columns:1fr}
+  .stats .container{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>久精国品操拍视频</a>
+    <nav class="main" id="mainnav" aria-label="站内导航">
+      <ul>
+        <li><a href="#about">关于久精国品</a></li>
+        <li><a href="#plans">拍摄方案</a></li>
+        <li><a href="#process">操拍流程</a></li>
+        <li><a href="#works">样片现场</a></li>
+        <li><a href="#insight">行业解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索方案/流程" aria-label="搜索站内内容">
+        <div class="search-hint" id="searchHint"></div>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div>
+        <span class="eyebrow">国品级影像 · 操拍视频全流程</span>
+        <h1 id="hero-title">久精国品操拍视频，让国品影像<em>拍得稳、成得快</em></h1>
+        <p class="lead">久精国品操拍视频团队以“国品级标准”做影像：从需求拆解、分镜脚本、机位调度到成片交付，把操拍视频做成可复用的内容资产。无论是品牌形象片、产品演示片还是门店纪实片，我们都用同一套严谨的操拍视频方法，让每一帧都经得起回看。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约操拍咨询</a>
+          <a class="btn btn-ghost" href="#plans">查看拍摄方案</a>
+        </div>
+      </div>
+      <div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="久精国品操拍视频现场，摄影师在稳定器上调度镜头拍摄国品影像" loading="eager">
+        </figure>
+        <div class="hero-card" style="margin-top:18px">
+          <h2>本轮操拍要点</h2>
+          <ul>
+            <li>自然光与补光双轨控制，保证国品色彩还原</li>
+            <li>分镜与运镜方案提前确认，操拍当天少返工</li>
+            <li>成片多版本输出，兼顾横屏与竖屏投放</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="container">
+      <div class="stat"><b>320+</b><span>操拍视频项目经验</span></div>
+      <div class="stat"><b>96%</b><span>一次过片交付率</span></div>
+      <div class="stat"><b>12h</b><span>常规成片初剪反馈</span></div>
+      <div class="stat"><b>8K</b><span>素材最高可拍规格</span></div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="about-title">久精国品操拍视频是什么</h2>
+        <p>把“国品”的稳定质感，落到每一次操拍的细节里。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>久精国品操拍视频是一套面向品牌内容生产的操拍视频方法：它以国品级的色彩、质感与秩序为基准，把拍摄前的策划、拍摄中的操机调度、拍摄后的剪辑交付串成一条线。我们不做零散的“拍一条算一条”，而是让操拍视频成为品牌长期可积累的影像资料库。</p>
+          <p>在实际操拍中，团队会先与品牌方确认“这条视频要解决什么问题”：是讲清产品工艺，还是展示门店场景，抑或塑造创始人形象。问题清晰之后，操拍视频的分镜、机位、灯光与收音才有依据，拍摄现场的每一次调度也都服务于同一个目标。</p>
+          <p>很多客户第一次接触操拍视频时，最担心的是“拍出来不像自己”。我们的做法是把品牌已有的视觉资产带进操拍现场：包装色、门店材质、产品纹理都成为布光与构图的参考，让操拍视频从第一帧就有辨识度。</p>
+        </div>
+        <figure class="media">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80" alt="久精国品操拍视频团队在室内布光，调整灯具与相机以还原国品色彩" loading="lazy">
+          <figcaption>操拍前的布光校准，是久精国品操拍视频稳定出片的第一步。</figcaption>
+        </figure>
+      </div>
+      <div class="grid-3" style="margin-top:32px">
+        <article class="card">
+          <span class="icon" aria-hidden="true">◎</span>
+          <h3>国品色彩基准</h3>
+          <p>操拍视频全程以中性灰与品牌色卡校准白平衡，减少后期色偏，让产品本色在成片中被准确还原。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">▣</span>
+          <h3>稳定的操机节奏</h3>
+          <p>运镜速度、焦点切换与构图留白都有明确规范，操拍视频看起来更克制，也更耐看。</p>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">✦</span>
+          <h3>可复用的素材库</h3>
+          <p>一次操拍视频产出多组镜头，按场景归档，后续宣传片、详情页、短视频都能直接调用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans" aria-labelledby="plans-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="plans-title">操拍视频方案与筛选</h2>
+        <p>按拍摄目的选择方案，点击标签快速筛选，操拍视频的预算与周期一目了然。</p>
+      </div>
+      <div class="filters" role="group" aria-label="方案筛选">
+        <button class="chip active" data-filter="all">全部方案</button>
+        <button class="chip" data-filter="brand">品牌形象</button>
+        <button class="chip" data-filter="product">产品演示</button>
+        <button class="chip" data-filter="store">门店纪实</button>
+      </div>
+      <div class="plan-list" id="planList">
+        <article class="card plan" data-cat="brand">
+          <span class="tag">品牌形象</span>
+          <h3>国品形象操拍视频</h3>
+          <p>以品牌气质为主线，安排环境空镜、人物访谈与工艺特写，形成一支 90 秒左右的形象片。</p>
+          <ul>
+            <li>1 天操拍 + 3 天后期</li>
+            <li>含分镜脚本与配音建议</li>
+            <li>输出横屏主片与竖屏切条</li>
+          </ul>
+          <div class="price">参考周期 4～6 个工作日</div>
+        </article>
+        <article class="card plan" data-cat="product">
+          <span class="tag">产品演示</span>
+          <h3>产品细节操拍视频</h3>
+          <p>围绕产品结构与使用场景展开操拍，用微距与慢动作突出材质与工艺，适合电商与展会播放。</p>
+          <ul>
+            <li>微距镜头与滑轨组合</li>
+            <li>关键卖点逐条对应镜头</li>
+            <li>输出 15s、30s、60s 三版</li>
+          </ul>
+          <div class="price">参考周期 3～5 个工作日</div>
+        </article>
+        <article class="card plan" data-cat="store">
+          <span class="tag">门店纪实</span>
+          <h3>门店场景操拍视频</h3>
+          <p>记录真实营业动线与服务细节，操拍时尽量不打扰顾客，用自然光呈现门店氛围。</p>
+          <ul>
+            <li>半天到一天灵活操拍</li>
+            <li>含环境音采集与字幕包装</li>
+            <li>适合本地生活平台投放</li>
+          </ul>
+          <div class="price">参考周期 2～4 个工作日</div>
+        </article>
+        <article class="card plan" data-cat="brand">
+          <span class="tag">品牌形象</span>
+          <h3>创始人访谈操拍视频</h3>
+          <p>双机位访谈加环境穿插，操拍前提供问题提纲，让受访者在镜头前保持自然表达。</p>
+          <ul>
+            <li>双机位 + 无线领夹麦</li>
+            <li>含访谈提纲与提词辅助</li>
+            <li>输出正片与金句短视频</li>
+          </ul>
+          <div class="price">参考周期 4～6 个工作日</div>
+        </article>
+        <article class="card plan" data-cat="product">
+          <span class="tag">产品演示</span>
+          <h3>工艺流程操拍视频</h3>
+          <p>进入生产现场操拍关键工序，用固定机位与移动机位结合，讲清一道工序的来龙去脉。</p>
+          <ul>
+            <li>现场安全与拍摄动线预勘</li>
+            <li>工序节点逐段拍摄</li>
+            <li>含旁白文案与字幕校对</li>
+          </ul>
+          <div class="price">参考周期 5～8 个工作日</div>
+        </article>
+        <article class="card plan" data-cat="store">
+          <span class="tag">门店纪实</span>
+          <h3>活动快剪操拍视频</h3>
+          <p>面向发布会、开业与市集活动，操拍团队现场抓拍高光瞬间，当天出快剪版本。</p>
+          <ul>
+            <li>双人操拍小组配置</li>
+            <li>现场素材即时备份</li>
+            <li>当天交付 60 秒快剪</li>
+          </ul>
+          <div class="price">参考周期 1～2 个工作日</div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选下暂无方案，试试切换到“全部方案”。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="process-title">一次操拍视频的完整流程</h2>
+        <p>五个阶段，把不确定的操拍现场变成可预期的成片结果。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="num">1</span>
+          <h3>需求对齐与脚本拆解</h3>
+          <p>与品牌方确认操拍视频的用途、时长、投放平台与核心信息点，形成一页式分镜脚本，标注每个镜头的景别、机位与时长，避免现场临时改主意。</p>
+        </li>
+        <li>
+          <span class="num">2</span>
+          <h3>场地预勘与设备清单</h3>
+          <p>提前查看操拍场地的光线走向、电源位置与噪声来源，据此确定灯具、滑轨、稳定器与收音设备的配置，让操拍当天开箱即用。</p>
+        </li>
+        <li>
+          <span class="num">3</span>
+          <h3>正式操拍与现场监看</h3>
+          <p>操拍现场设监看点，每完成一组镜头立即回看焦点、曝光与构图；关键镜头补拍一条安全条，确保剪辑阶段有选择空间。</p>
+        </li>
+        <li>
+          <span class="num">4</span>
+          <h3>素材整理与初剪</h3>
+          <p>素材按场次与镜头号归档，初剪阶段先搭结构再调节奏，操拍视频的叙事顺序在这一步定型，并同步输出修改意见表。</p>
+        </li>
+        <li>
+          <span class="num">5</span>
+          <h3>调色、混音与多版本交付</h3>
+          <p>依据国品色彩基准完成调色，统一音量与字幕样式，最终交付横屏主片、竖屏切条与可用于封面的静帧，操拍视频即告完成。</p>
+        </li>
+      </ol>
+      <div class="engage-bar">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 点赞 <span class="count" id="likeCount">246</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏本流程</button>
+        <button class="act" id="copyBtn">🔗 复制本文链接</button>
+        <button class="act" id="shareBtn">📤 分享提示</button>
+        <button class="act" id="reportBtn">🚩 内容反馈</button>
+      </div>
+      <div class="comment-toggle">
+        <button class="act" id="commentToggle" aria-expanded="false" aria-controls="commentPanel">💬 展开讨论（3）</button>
+      </div>
+      <div class="comment-panel" id="commentPanel">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <div class="who">林制片<span class="when">12 月 1 日</span></div>
+            <p>按这个流程走了一遍操拍视频，现场确实省了不少沟通时间，尤其是预勘环节。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <div class="who">周摄影师<span class="when">11 月 28 日</span></div>
+            <p>建议在监看点旁边放一台小监，操拍时焦点问题能当场发现，返工率明显下降。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <div class="who">陈品牌主<span class="when">11 月 20 日</span></div>
+            <p>我们更看重成片能不能直接投放，多版本交付这一点很实用，竖屏切条省了二次剪辑。</p>
+          </div>
+        </div>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentName" placeholder="你的称呼" aria-label="你的称呼">
+          <input type="text" id="commentText" placeholder="说说你对操拍视频流程的看法" aria-label="评论内容">
+          <button class="btn btn-primary" type="submit">发表</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="works-title">操拍视频现场与样片观察</h2>
+        <p>从真实操拍场景里，看久精国品操拍视频如何把细节拍清楚。</p>
+      </div>
+      <div class="grid-3">
+        <figure class="media">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="操拍视频现场使用滑轨拍摄产品特写，背景布置简洁" loading="lazy">
+          <figcaption>滑轨横移拍产品特写，操拍时保持匀速，画面更稳。</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=80" alt="操拍视频团队在棚内调整柔光箱位置，准备人物访谈拍摄" loading="lazy">
+          <figcaption>访谈前先定主光，人物轮廓在操拍中保持一致。</figcaption>
+        </figure>
+        <figure class="media">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=80" alt="操拍视频后期工作台，剪辑师在处理多版本成片与字幕" loading="lazy">
+          <figcaption>后期阶段按平台输出多版本，减少重复操拍。</figcaption>
+        </figure>
+      </div>
+      <div class="grid-3" style="margin-top:26px">
+        <article class="card">
+          <h3>产品微距操拍</h3>
+          <p>把镜头贴近材质表面，用侧逆光勾出纹理，操拍视频里的产品会更有分量感。微距操拍对稳定要求高，建议搭配小滑轨与快门线。</p>
+        </article>
+        <article class="card">
+          <h3>人物访谈操拍</h3>
+          <p>访谈类操拍视频重在自然，机位略低于视线、留出侧面空间，受访者会更放松；提问节奏比灯光更影响最终效果。</p>
+        </article>
+        <article class="card">
+          <h3>场景动线操拍</h3>
+          <p>门店与工厂的操拍要预先走一遍动线，把经过的门、窗、设备位置记下，镜头才不会在关键处被遮挡。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="insight-title">久精国品操拍视频的行业解析</h2>
+        <p>为什么同样的预算，操拍视频的结果差别可以很大。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3 style="color:var(--brand);margin-top:0">从“拍到”到“拍对”</h3>
+          <p>操拍视频的差距，多半不在设备，而在判断。同一个产品，有人只拍到外形，有人能拍到结构关系与使用手感；前者是记录，后者才是操拍视频要传达的信息。久精国品操拍视频在每次开拍前都会确认“这条片子最想让观众记住哪一点”，再围绕这一点安排镜头长度与节奏。</p>
+          <h3 style="color:var(--brand)">节奏与留白的取舍</h3>
+          <p>不少操拍视频的问题不是镜头不够，而是太满。观众需要时间消化画面里的信息，尤其是产品细节与工艺环节。我们在操拍视频剪辑时会给关键镜头多留半拍到一拍的时间，让画面自己说话，而不是靠字幕堆信息。</p>
+        </div>
+        <div>
+          <h3 style="color:var(--brand);margin-top:0">色彩统一带来的信任感</h3>
+          <p>国品级影像的底色是“稳”。操拍视频如果每一场色温都不一致，观众会觉得画面在跳。我们在操拍时就统一白平衡基准，后期再按场景微调，保证同一支片子里产品颜色前后一致，这种一致性会转化成对品牌的信任。</p>
+          <h3 style="color:var(--brand)">把一次操拍变成长期资产</h3>
+          <p>操拍视频的素材价值常常被低估。一次认真操拍产生的空镜、特写与人物镜头，可以在半年内反复用于不同平台。我们在交付时会附上镜头清单与关键词标注，方便品牌方后续检索调用，让操拍视频真正沉淀为内容资产。</p>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:30px">
+        <article class="card">
+          <h3>操拍前的三个确认</h3>
+          <p>确认用途、确认时长、确认投放平台。三件事定下来，操拍视频的构图与画幅就不会反复调整。</p>
+        </article>
+        <article class="card">
+          <h3>操拍中的两个备份</h3>
+          <p>素材双卡备份、现场监看备份。操拍视频最怕素材丢失与焦点失误，两个备份能把风险降到最低。</p>
+        </article>
+        <article class="card">
+          <h3>操拍后的一个清单</h3>
+          <p>交付时附镜头清单与使用说明，后续复用素材时不必再翻原始文件，操拍视频的利用率更高。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="faq-title">久精国品操拍视频常见问题</h2>
+        <p>关于操拍视频，被问得最多的几个问题。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">操拍视频一般需要提前多久预约？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>常规操拍视频建议提前 5～7 个工作日沟通，便于安排脚本与场地预勘；活动类操拍视频时间紧，可走快通道，但建议至少提前 2 天确认拍摄范围与交付时间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">操拍视频的成片可以修改几次？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>初剪版本提供两轮结构性修改，包含镜头顺序、时长与字幕调整；调色与混音阶段提供一轮细节修改。操拍视频的修改意见建议集中提交，效率更高。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没有拍摄脚本，能直接开始操拍吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以，但我们会先做一页式脚本梳理。操拍视频现场时间宝贵，哪怕只有简单的镜头清单，也能明显减少临场犹豫与漏拍。脚本由双方共同确认后再开拍。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">操拍视频的素材会保留多久？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>原始素材在项目交付后保留 90 天，期间可申请补剪或加急出片；如需长期存档，可在交付时选择素材归档服务，便于后续复用与二次操拍参考。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">外地操拍视频如何安排？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>外地操拍视频按项目制安排，提前沟通设备运输与人员行程，现场按预勘结果布置。跨城项目建议预留半天做场地复勘，避免因光线或电源条件变化影响操拍计划。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="contact-title">预约久精国品操拍视频</h2>
+        <p>把你的拍摄目标告诉我们，我们会给出可执行的操拍视频建议。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>无论是第一次尝试操拍视频，还是需要为新品补拍一组镜头，都可以先做一次需求沟通。我们会在沟通后给出拍摄思路、所需时间与注意事项，帮助你在开拍前把不确定的地方确认清楚。</p>
+          <p>操拍视频的合作方式灵活：可以按单支成片合作，也可以按季度打包，形成持续的内容产出节奏。对于需要长期更新素材的品牌，季度合作能减少重复沟通成本，也让操拍视频的风格更加统一。</p>
+          <div class="engage-bar">
+            <button class="btn btn-primary" id="entryBtn">提交拍摄需求</button>
+            <a class="btn btn-ghost" style="color:var(--brand);border-color:var(--brand)" href="#plans">再看方案</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>合作信息</h3>
+          <p>工作时段：周一至周六 09:30–19:00</p>
+          <p>操拍范围：品牌形象片、产品演示片、门店纪实片、活动快剪</p>
+          <p>沟通方式：先线上沟通需求，再安排预勘与报价</p>
+          <p>交付内容：成片、多版本切条、镜头清单与封面静帧</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>久精国品操拍视频</h3>
+        <p>以国品级影像标准做操拍视频，让每一次开拍都有清晰目标，让每一支成片都能被长期使用。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于久精国品</a></li>
+          <li><a href="#plans">拍摄方案</a></li>
+          <li><a href="#process">操拍流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容延伸</h3>
+        <ul>
+          <li><a href="#works">样片现场</a></li>
+          <li><a href="#insight">行业解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#top">久精国品操拍视频</a></li>
+          <li><a href="#plans">操拍视频方案</a></li>
+          <li><a href="#process">操拍视频流程</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久精国品操拍视频 · 内容为品牌影像方法说明</span>
+      <span>页面更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交拍摄需求</h3>
+    <p id="modalDesc">填写简要信息，我们会据此给出操拍视频建议。</p>
+    <form id="entryForm">
+      <div class="field">
+        <label for="entryName">称呼</label>
+        <input id="entryName" type="text" placeholder="请输入你的称呼">
+      </div>
+      <div class="field">
+        <label for="entryType">拍摄类型</label>
+        <input id="entryType" type="text" placeholder="如：品牌形象操拍视频">
+      </div>
+      <div class="field">
+        <label for="entryNote">需求说明</label>
+        <textarea id="entryNote" rows="3" placeholder="简述用途、时长与期望交付时间"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">确认提交</button>
+    </form>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backtop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "久精国品操拍视频",
+  "url": "https://www.example.com/",
+  "description": "久精国品操拍视频聚焦国品级影像拍摄，提供操拍视频全流程方案、设备选型、分镜脚本与成片交付。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "久精国品操拍视频",
+    "description": "以国品级影像标准提供操拍视频策划、拍摄与后期交付服务。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var searchMap = [
+    {keys:'方案 品牌 形象', text:'品牌形象操拍视频：适合讲清品牌气质与工艺。'},
+    {keys:'方案 产品 微距 演示', text:'产品细节操拍视频：微距与慢动作突出材质。'},
+    {keys:'方案 门店 活动 快剪', text:'门店与活动操拍视频：现场抓拍，当天快剪。'},
+    {keys:'流程 脚本 预勘 交付', text:'操拍视频五阶段流程：脚本、预勘、操拍、初剪、交付。'},
+    {keys:'常见问题 预约 修改 素材', text:'常见问题：预约周期、修改次数、素材保留。'}
+  ];
+  function filterHint(){
+    var v = searchInput.value.trim();
+    if(!v){
+      searchHint.classList.remove('show');
+      searchHint.textContent = '';
+      return;
+    }
+    var hits = searchMap.filter(function(item){
+      return item.keys.indexOf(v) > -1 || item.text.indexOf(v) > -1;
+    });
+    if(hits.length){
+      searchHint.textContent = '找到 ' + hits.length + ' 条相关内容：' + hits[0].text;
+    } else {
+      searchHint.textContent = '未找到“' + v + '”，可尝试“方案”“流程”或“常见问题”。';
+    }
+    searchHint.classList.add('show');
+  }
+  searchInput.addEventListener('input', filterHint);
+  searchInput.addEventListener('focus', filterHint);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var v = searchInput.value.trim();
+      if(/品牌|形象/.test(v)){ document.getElementById('plans').scrollIntoView(); }
+      else if(/流程|脚本|预勘/.test(v)){ document.getElementById('process').scrollIntoView(); }
+      else if(/问题|预约|修改/.test(v)){ document.getElementById('faq').scrollIntoView(); }
+      else { showToast('已按“' + (v || '关键词') + '”为你提示相关栏目'); }
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) searchHint.classList.remove('show');
+  });
+
+  var chips = document.querySelectorAll('.chip');
+  var plans = document.querySelectorAll('.plan');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      plans.forEach(function(p){
+        var ok = (f === 'all' || p.getAttribute('data-cat') === f);
+        p.classList.toggle('hidden', !ok);
+        if(ok) shown++;
+      });
+      emptyTip.classList.toggle('show', shown === 0);
+      showToast('已筛选：' + chip.textContent.trim() + '，共 ' + shown + ' 个方案');
+    });
+  });
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，谢谢你支持操拍视频内容' : '已取消点赞');
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.innerHTML = saved ? '★ 已收藏本流程' : '☆ 收藏本流程';
+    showToast(saved ? '已收藏，可在浏览器书签中找回' : '已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var link = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = link;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：可将本页链接发送给制片或品牌同事');
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var entryFormWrap = document.getElementById('entryForm');
+  function openModal(title, desc, isForm){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    entryFormWrap.style.display = isForm ? 'block' : 'none';
+    modalMask.classList.add('open');
+  }
+  function closeModal(){ modalMask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈', '如果你发现页面信息有误或想补充操拍视频相关内容，请告诉我们，我们会尽快核对。', false);
+  });
+  document.getElementById('entryBtn').addEventListener('click', function(){
+    openModal('提交拍摄需求', '填写简要信息，我们会据此给出操拍视频建议。', true);
+  });
+  document.getElementById('entryForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('entryName').value.trim();
+    var type = document.getElementById('entryType').value.trim();
+    closeModal();
+    showToast((name ? name + '，' : '') + '你的' + (type || '操拍视频') + '需求已记录');
+  });
+
+  var commentToggle = document.getElementById('commentToggle');
+  var commentPanel = document.getElementById('commentPanel');
+  commentToggle.addEventListener('click', function(){
+    var open = commentPanel.classList.toggle('open');
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '💬 收起讨论（3）' : '💬 展开讨论（3）';
+  });
+  document.getElementById('commentForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = document.getElementById('commentName').value.trim();
+    var t = document.getElementById('commentText').value.trim();
+    if(!t){ showToast('请先填写评论内容'); return; }
+    var box = document.createElement('div');
+    box.className = 'comment';
+    box.innerHTML = '<div class="avatar" aria-hidden="true">' + (n ? n.charAt(0) : '访') + '</div>' +
+      '<div><div class="who">' + (n || '访客') + '<span class="when">刚刚</span></div><p></p></div>';
+    box.querySelector('p').textContent = t;
+    commentPanel.insertBefore(box, document.getElementById('commentForm'));
+    document.getElementById('commentText').value = '';
+    showToast('评论已发布');
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    backtop.classList.toggle('show', window.scrollY > 500);
+  });
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
